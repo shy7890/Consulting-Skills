@@ -6,7 +6,7 @@
 
 **源码公开，个人非商业免费使用。** 本项目采用[个人非商业使用许可](LICENSE)（并非开源协议），允许个人学习、交本人作业和展示本人成品。
 
-[德勤风竖版报告](#deloitte) · [安装技能](#安装技能) · [复现一份报告](#复现一份报告) · [关注与更新](#关注与更新) · [使用范围](#使用范围)
+[德勤风竖版报告](#deloitte) · [关注与更新](#关注与更新) · [安装技能](#安装技能) · [复现一份报告](#复现一份报告) · [使用范围](#使用范围)
 
 <a id="deloitte"></a>
 
@@ -47,6 +47,15 @@ Skill 会先生成多款封面，排上报告题名，让你并排挑选。默�
 </table>
 
 前四张取自报告正文，后两张为新版校样。封面为 AI 概念图，样稿依据瑞幸咖啡公开财报独立制作，与德勤、瑞幸咖啡均无隶属、授权或背书关系。
+
+## 关注与更新
+
+<table>
+<tr>
+<td width="92" align="center" valign="middle"><img src="assets/xiaohongshu-avatar.png" width="72" height="72" alt="小红书头像：觊觎天空的鱼"></td>
+<td valign="middle"><strong>小红书：<a href="https://www.xiaohongshu.com/user/profile/625191c8000000000d0329f9">觊觎天空的鱼🐟</a></strong><br>小红书号：<code>2881123321</code><br>持续分享咨询风排版 Skill、实测案例与系列更新，欢迎关注交流。</td>
+</tr>
+</table>
 
 ## 安装技能
 
@@ -116,15 +125,6 @@ python "$skill/scripts/export_pdf.py" build/service.docx build/service-print --p
 | [PDF 校样](skills/deloitte-editorial-design/references/verify.md) | Word 或 LibreOffice 负责导出。pypdf 和 pdfplumber 检查真实文件 |
 | [补充图表](skills/deloitte-editorial-design/references/report-api.md#图片与静态图源) | 可选的 SVG 绘图脚本使用 Node.js，无需安装 npm 包 |
 | [封面比选](skills/deloitte-editorial-design/references/board-api.md) | Python 标准库生成离线校样板。默认四款，支持按实际图片数量自动排版 |
-
-## 关注与更新
-
-<table>
-<tr>
-<td width="92" align="center" valign="middle"><a href="https://www.xiaohongshu.com/user/profile/625191c8000000000d0329f9"><img src="assets/xiaohongshu-avatar.png" width="72" height="72" alt="小红书头像：觊觎天空的鱼"></a></td>
-<td valign="middle"><strong>小红书：<a href="https://www.xiaohongshu.com/user/profile/625191c8000000000d0329f9">觊觎天空的鱼🐟</a></strong>　小红书号：<code>2881123321</code><br>持续分享咨询风排版 Skill、实测案例与系列更新，欢迎关注交流。</td>
-</tr>
-</table>
 
 ## 使用范围
 
