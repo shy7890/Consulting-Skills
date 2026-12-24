@@ -1,0 +1,11 @@
+{
+  "round": 1,
+  "title": "",
+  "layout": "portrait",
+  "candidates": [
+    { "id": "A", "image": "R1-A.png" },
+    { "id": "B", "image": "R1-B.png" },
+    { "id": "C", "image": "R1-C.png" },
+    { "id": "D", "image": "R1-D.png" }
+  ]
+}
