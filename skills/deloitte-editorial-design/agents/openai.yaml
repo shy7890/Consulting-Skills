@@ -1,0 +1,4 @@
+interface:
+  display_name: "德勤风竖版报告"
+  short_description: "为中文 Word 和 PDF 报告设计多款封面、双栏正文和图表，逐页校样"
+  default_prompt: "请用 $deloitte-editorial-design 把材料排成竖版报告。先生成四款封面，排上真实题名供我选择。保留原始数据和出处，交付可编辑的 Word 和同源 PDF。"
